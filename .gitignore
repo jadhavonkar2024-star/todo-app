@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# SQLite database (keep instance folder, ignore local personal DB data)
+instance/*.db
+instance/*.sqlite3
+
+# Environment variables & editor files
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
